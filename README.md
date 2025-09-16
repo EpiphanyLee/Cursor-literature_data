@@ -1,0 +1,1 @@
+# Cursor-literature_data
